@@ -1,0 +1,61 @@
+.categorySelector {
+  margin-bottom: 2rem;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.categoryList {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  min-width: max-content;
+}
+
+.categoryButton {
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--border-color);
+  background-color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.categoryButton:hover {
+  background-color: #f8f9fa;
+  border-color: #dadce0;
+}
+
+.categoryButton.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.categorySelector::-webkit-scrollbar {
+  height: 6px;
+}
+
+.categorySelector::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.categorySelector::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.categorySelector::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.categorySelector {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: thin;  /* Firefox */
+}
